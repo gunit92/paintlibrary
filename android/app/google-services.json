@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "443264678540",
+    "firebase_url": "https://paintlib-3a808-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "paintlib-3a808",
+    "storage_bucket": "paintlib-3a808.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:443264678540:android:95dc0fd84038f7adc0d9a9",
+        "android_client_info": {
+          "package_name": "com.pds.paint_lib"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAn9Ny2uoVOdtZxSHPAxsbCEGrdTa6zlLo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

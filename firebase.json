@@ -1,0 +1,52 @@
+{
+  "database": {
+    "rules": "database.rules.json"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "paintlib-3a808",
+          "appId": "1:443264678540:android:95dc0fd84038f7adc0d9a9",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "paintlib-3a808",
+          "appId": "1:443264678540:ios:9b9985e3c2e47d87c0d9a9",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "paintlib-3a808",
+          "appId": "1:443264678540:ios:9b9985e3c2e47d87c0d9a9",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "paintlib-3a808",
+          "configurations": {
+            "android": "1:443264678540:android:95dc0fd84038f7adc0d9a9",
+            "ios": "1:443264678540:ios:9b9985e3c2e47d87c0d9a9",
+            "macos": "1:443264678540:ios:9b9985e3c2e47d87c0d9a9",
+            "web": "1:443264678540:web:4e9514d8b3af1048c0d9a9",
+            "windows": "1:443264678540:web:a0eb273fee3f2526c0d9a9"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

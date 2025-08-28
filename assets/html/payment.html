@@ -1,0 +1,60 @@
+<!DOCTYPE html><html>
+<meta name="viewport" content="width=device-width">
+<head><title>RazorPay Web Payment</title></head>
+<body>
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script>
+          const queryString=window.location.search;
+          console.log(queryString);
+          const urlParams=new URLSearchParams(queryString);
+          const price=urlParams.get('price')
+          const name=urlParams.get('name')
+          const email=urlParams.get('email')
+          const mob=urlParams.get('mob')
+                    console.log(price);
+
+       var options = {
+         "key": "rzp_test_aY65tPpUHE0AsA",
+          "amount":price*100, "currency": "INR",
+          "name": "PaintLib",
+          "description": "Test Transaction",
+          "image": "http://www.kcjm.in/wp-content/uploads/2018/07/the-institute-of-chartered-accountants-of-india-vector-logo.png",
+          "handler": function (response){
+          const message ={
+                    message: "success",
+                     paymentId: response.razorpay_payment_id,
+             };
+
+             window.parent.postMessage(message,"*");      //2
+<!--             window.parent.postMessage(response.razorpay_payment_id,"*");      //2-->
+<!--             alert(response.razorpay_payment_id);-->
+<!--             alert(response.razorpay_order_id);-->
+<!--             alert(response.razorpay_signature)-->
+          },
+          "prefill": {
+             "name": name,
+             "email": email,
+             "contact": mob
+           },
+           "notes": {
+             "address": "Autofy"
+          },
+          "theme": {
+             "color": "#063D60"
+          },
+          "modal": {
+            "ondismiss": function(){
+               window.parent.postMessage("MODAL_CLOSED","*");   //3
+            }
+          }
+       };
+
+       var rzp1 = new Razorpay(options);
+       window.onload = function(e){  //1
+          rzp1.open();
+          e.preventDefault();
+       }
+
+     </script>
+</body>
+</html>
